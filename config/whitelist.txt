@@ -429,7 +429,7 @@ A2OSOUL A2OLITE出道快乐,https://douyu-cf.pages.dev/douyu/40471.flv
 手撕俄罗斯蓝罐大鱼,https://douyu-cf.pages.dev/douyu/7537881.flv
 狄仁杰:元芳你怎么看,https://douyu-cf.pages.dev/douyu/12183882.flv
 欢迎来到比基尼海滩,https://douyu-cf.pages.dev/douyu/12400977.flv
-【胡椒粉的胡歌】 你清高 · 你了不起！,https://douyu-cf.pages.dev/douyu/5448413.flv
+【胡椒粉的胡歌】 你清高，你了不起！,https://douyu-cf.pages.dev/douyu/5448413.flv
 【奇光】24H小时不间断｜怀旧经典老剧,https://douyu-cf.pages.dev/douyu/8009547.flv
 骑士不让播了，先随便播下吧,https://douyu-cf.pages.dev/douyu/1218414.flv
 【全体起立】你的本山大叔超强来袭,https://douyu-cf.pages.dev/douyu/9817716.flv
@@ -1298,8 +1298,8 @@ kura_yun的直播间,https://douyu-cf.pages.dev/douyu/4627432.flv
 阿巳与小铃铛甜蜜日常,https://douyu-cf.pages.dev/douyu/9702820.flv
 
 # 虎牙一起看
-[楚汉骄雄] 再现历史风云 · 刘邦与项羽的智勇较量,https://mursor.ottiptv.cc/huya/29465854
-王漫妮 · 揭秘上海富婆圈,https://mursor.ottiptv.cc/huya/21059609
+[楚汉骄雄] 再现历史风云，刘邦与项羽的智勇较量,https://mursor.ottiptv.cc/huya/29465854
+王漫妮，揭秘上海富婆圈,https://mursor.ottiptv.cc/huya/21059609
 ﻿我是一颗小虎牙,https://mursor.ottiptv.cc/huya/10279885
 我是一颗小虎牙,https://mursor.ottiptv.cc/huya/10299733
 我是一颗小虎牙,https://mursor.ottiptv.cc/huya/10542096
@@ -1376,7 +1376,7 @@ sha生·能过审是奇迹,https://mursor.ottiptv.cc/huya/11352876
 【猫和老鼠】汤姆和杰瑞的故事,https://mursor.ottiptv.cc/huya/11352879
 大秦，终章！,https://mursor.ottiptv.cc/huya/11352881
 网球王子·费德勒看了想打人	,https://mursor.ottiptv.cc/huya/11352882
-鬼吹灯虐我千百遍 · 我待鬼吹灯如初恋,https://mursor.ottiptv.cc/huya/11352883
+鬼吹灯虐我千百遍，我待鬼吹灯如初恋,https://mursor.ottiptv.cc/huya/11352883
 经典Han国高分电影 ,https://mursor.ottiptv.cc/huya/11352884
 暗夜将至，宁缺能否破晓而出，守护苍生？,https://mursor.ottiptv.cc/huya/11352885
 【警匪】不会演戏的警察不是好卧底,https://mursor.ottiptv.cc/huya/11352886
@@ -1390,7 +1390,7 @@ sha生·能过审是奇迹,https://mursor.ottiptv.cc/huya/11352876
 [雪鹰领主] 傲雪凌霜、战鹰超凡！,https://mursor.ottiptv.cc/huya/11352895
 从前有座灵剑山，师徒笑闯遇连连,https://mursor.ottiptv.cc/huya/11352896
 不挤电影院也能笑着过春节！,https://mursor.ottiptv.cc/huya/11352897
-《云南虫谷》奔跑吧 · 胡八一!,https://mursor.ottiptv.cc/huya/11352898
+《云南虫谷》奔跑吧，胡八一!,https://mursor.ottiptv.cc/huya/11352898
 看县令张卫健破获疑案！,https://mursor.ottiptv.cc/huya/11352899
 [全职高手] 叶修，十年荣耀多少过往！,https://mursor.ottiptv.cc/huya/11352901
 si神来了系列  好怕怕,https://mursor.ottiptv.cc/huya/11352903
@@ -1718,7 +1718,7 @@ tu槽大会 笑死人不偿命,https://mursor.ottiptv.cc/huya/21059555
 顾晓梦夺妻战,https://mursor.ottiptv.cc/huya/21059605
 各位观众 五条A！！！！,https://mursor.ottiptv.cc/huya/21059607
 传闻中的陈芊芊，轻喜穿越~,https://mursor.ottiptv.cc/huya/21059608
-王漫妮 · 揭秘上海富婆圈,https://mursor.ottiptv.cc/huya/21059609
+王漫妮，揭秘上海富婆圈,https://mursor.ottiptv.cc/huya/21059609
 KO榜南波万何在？,https://mursor.ottiptv.cc/huya/21059610
 聂风大战步惊云,https://mursor.ottiptv.cc/huya/21059612
 写给大人的梦想和热血,https://mursor.ottiptv.cc/huya/21059613
@@ -1825,7 +1825,7 @@ KO榜南波万何在？,https://mursor.ottiptv.cc/huya/21059610
 【繁花】我是我自己的码头！,https://mursor.ottiptv.cc/huya/23749083
 手中有剑，方能保护自己珍惜之人,https://mursor.ottiptv.cc/huya/23824164
 来自万圣节的追杀,https://mursor.ottiptv.cc/huya/23824171
-致我最爱的港版西游记 · 致我的童年,https://mursor.ottiptv.cc/huya/23829447
+致我最爱的港版西游记，致我的童年,https://mursor.ottiptv.cc/huya/23829447
 成龙经典武打动作片,https://mursor.ottiptv.cc/huya/23829474
 那个年代的故事很真实,https://mursor.ottiptv.cc/huya/23829537
 【叶师傅】我要打十个,https://mursor.ottiptv.cc/huya/23829543
@@ -1996,13 +1996,13 @@ Duang龙叔经典 宝贝计划警察故事,https://mursor.ottiptv.cc/huya/263558
 [大唐双龙传] 以布衣之身，搅动天下风云,https://mursor.ottiptv.cc/huya/29465850
 [创世纪] 梦想与背叛交织，你能否预测下一个商业帝国的崛起？,https://mursor.ottiptv.cc/huya/29465852
 [妙手仁心] 生死边缘的抉择你能否感同身受？,https://mursor.ottiptv.cc/huya/29465853
-[楚汉骄雄] 再现历史风云 · 刘邦与项羽的智勇较量,https://mursor.ottiptv.cc/huya/29465854
+[楚汉骄雄] 再现历史风云，刘邦与项羽的智勇较量,https://mursor.ottiptv.cc/huya/29465854
 [扫黄先锋] 暗夜追光，如何揭开欲望背后的丑陋？,https://mursor.ottiptv.cc/huya/29465855
 刑事侦缉档案,https://mursor.ottiptv.cc/huya/29465856
 [陀枪师姐] 警花持枪，柔情铁骨，正义与爱情如何交织？,https://mursor.ottiptv.cc/huya/29465857
 笑看风云，谁能在变幻莫测的商战与情网中站到最后？,https://mursor.ottiptv.cc/huya/29465858
 天地争霸美猴王 这个唐僧是最好的唐僧了吧,https://mursor.ottiptv.cc/huya/29465859
-大师兄 · 师傅被妖怪抓走了！,https://mursor.ottiptv.cc/huya/29465860
+大师兄，师傅被妖怪抓走了！,https://mursor.ottiptv.cc/huya/29465860
 黄金圣母烂好人 刘三好,https://mursor.ottiptv.cc/huya/29465861
 蓝忘机魏无羡，纯纯兄弟情,https://mursor.ottiptv.cc/huya/29465862
 摸金校尉造访龙岭！,https://mursor.ottiptv.cc/huya/29465863
@@ -2227,7 +2227,7 @@ All in!下一把是翻盘还是毁灭~,https://mursor.ottiptv.cc/huya/29982612
 倩女幽魂三部曲,https://mursor.ottiptv.cc/huya/30569095
 无间道三部,https://mursor.ottiptv.cc/huya/30571777
 小虎牙-utlD6COtZ6的直播间,https://mursor.ottiptv.cc/huya/30580116
-英叔归来 · 速速来看！,https://mursor.ottiptv.cc/huya/30631704
+英叔归来，速速来看！,https://mursor.ottiptv.cc/huya/30631704
 集香港电影经典之大作！,https://mursor.ottiptv.cc/huya/30631706
 经典喜剧一览，重返当年欢乐！,https://mursor.ottiptv.cc/huya/30631713
 喜剧之王周星驰经典电影 一起来看！！,https://mursor.ottiptv.cc/huya/30631741
@@ -2301,7 +2301,7 @@ All in!下一把是翻盘还是毁灭~,https://mursor.ottiptv.cc/huya/29982612
 英叔鬼片 胆小莫入,https://mursor.ottiptv.cc/huya/31403034
 咏春叶问,https://mursor.ottiptv.cc/huya/31403045
 国产经典探案神剧,https://mursor.ottiptv.cc/huya/20969144
-《云南虫谷》奔跑吧 · 胡八一!,https://mursor.ottiptv.cc/huya/11352898
+《云南虫谷》奔跑吧，胡八一!,https://mursor.ottiptv.cc/huya/11352898
 
 # YY轮播
 狂飙,https://mursor.ottiptv.cc/yy/14072363
@@ -2388,7 +2388,7 @@ All in!下一把是翻盘还是毁灭~,https://mursor.ottiptv.cc/huya/29982612
 洪金宝福星系列,https://mursor.ottiptv.cc/yy/1354924839
 刘英岁月,https://mursor.ottiptv.cc/yy/1354926537
 粟裕大将-影视,https://mursor.ottiptv.cc/yy/1354926542
-抗日神片 · 燃爆抗战热血魂,https://mursor.ottiptv.cc/yy/1354926600
+抗日神片，燃爆抗战热血魂,https://mursor.ottiptv.cc/yy/1354926600
 岳云鹏宋小宝也来演电影了？,https://mursor.ottiptv.cc/yy/1354926612
 沸点,https://mursor.ottiptv.cc/yy/1354926622
 你最爱的小龙女-神雕侠侣,https://mursor.ottiptv.cc/yy/1354926637
@@ -2404,7 +2404,7 @@ All in!下一把是翻盘还是毁灭~,https://mursor.ottiptv.cc/huya/29982612
 能耐大了第1季,https://mursor.ottiptv.cc/yy/1354930195
 永远的经典系列,https://mursor.ottiptv.cc/yy/1354930204
 科幻电影,https://mursor.ottiptv.cc/yy/1354930209
-忠诚无畏 · 战犬出击,https://mursor.ottiptv.cc/yy/1354930225
+忠诚无畏，战犬出击,https://mursor.ottiptv.cc/yy/1354930225
 漫威十年老粉福利来了,https://mursor.ottiptv.cc/yy/1354930233
 带你领略四季的变化,https://mursor.ottiptv.cc/yy/1354930816
 国内科幻片来袭,https://mursor.ottiptv.cc/yy/1354930821
@@ -2464,7 +2464,7 @@ All in!下一把是翻盘还是毁灭~,https://mursor.ottiptv.cc/huya/29982612
 不欺不遇邂逅良缘,https://mursor.ottiptv.cc/yy/1354932405
 幸运贩卖机,https://mursor.ottiptv.cc/yy/1354932407
 艾迪格里芬：经典就是我,https://mursor.ottiptv.cc/yy/1354932409
-一代经典电影 · 我很快乐,https://mursor.ottiptv.cc/yy/1354932420
+一代经典电影，我很快乐,https://mursor.ottiptv.cc/yy/1354932420
 疯狂电影人2带你解锁无厘头拍戏,https://mursor.ottiptv.cc/yy/1354932426
 哑巴竟然会说话,https://mursor.ottiptv.cc/yy/1354932427
 一辆豪车配四个戏精,https://mursor.ottiptv.cc/yy/1354932429
@@ -2545,7 +2545,7 @@ All in!下一把是翻盘还是毁灭~,https://mursor.ottiptv.cc/huya/29982612
 雪中悍刀行,https://mursor.ottiptv.cc/yy/1382660835
 真实案件系列,https://mursor.ottiptv.cc/yy/1382671124
 赵本山《超清版》,https://mursor.ottiptv.cc/yy/1382683959
-新主播 · 求照顾,https://mursor.ottiptv.cc/yy/1382690406
+新主播，求照顾,https://mursor.ottiptv.cc/yy/1382690406
 神医喜来乐,https://mursor.ottiptv.cc/yy/1382714119
 YY用户,https://mursor.ottiptv.cc/yy/1382735540
 情满四合院-高分电视剧,https://mursor.ottiptv.cc/yy/1382735541
@@ -2580,7 +2580,7 @@ YY用户,https://mursor.ottiptv.cc/yy/1382735572
 史诗级科幻电影-阿凡达,https://mursor.ottiptv.cc/yy/1382735577
 YY用户,https://mursor.ottiptv.cc/yy/1382735578
 YY用户,https://mursor.ottiptv.cc/yy/1382735579
-窈窕奶爸反差萌翻 · 硬汉被迫营业,https://mursor.ottiptv.cc/yy/1382735581
+窈窕奶爸反差萌翻，硬汉被迫营业,https://mursor.ottiptv.cc/yy/1382735581
 二号交通站,https://mursor.ottiptv.cc/yy/1382735582
 大台风,https://mursor.ottiptv.cc/yy/1382735583
 YY用户,https://mursor.ottiptv.cc/yy/1382735584
@@ -2594,13 +2594,13 @@ YY用户,https://mursor.ottiptv.cc/yy/1382735624
 本山快乐营2,https://mursor.ottiptv.cc/yy/1382736718
 生死极速救援,https://mursor.ottiptv.cc/yy/1382736719
 贾玲春晚小品,https://mursor.ottiptv.cc/yy/1382736720
-从溺水到冠军 · 热血泳坛励志传奇,https://mursor.ottiptv.cc/yy/1382736723
+从溺水到冠军，热血泳坛励志传奇,https://mursor.ottiptv.cc/yy/1382736723
 YY用户,https://mursor.ottiptv.cc/yy/1382736795
 YY用户,https://mursor.ottiptv.cc/yy/1382736797
 热烈的玫瑰,https://mursor.ottiptv.cc/yy/1382736798
 国外科幻,https://mursor.ottiptv.cc/yy/1382736800
 燃爆动作片,https://mursor.ottiptv.cc/yy/1382736801
-热血少年上线 · 《长歌行》开播,https://mursor.ottiptv.cc/yy/1382736802
+热血少年上线，《长歌行》开播,https://mursor.ottiptv.cc/yy/1382736802
 变形金刚,https://mursor.ottiptv.cc/yy/1382736803
 战地：异种浩劫,https://mursor.ottiptv.cc/yy/1382736804
 YY用户,https://mursor.ottiptv.cc/yy/1382736805
@@ -2653,7 +2653,7 @@ YY用户,https://mursor.ottiptv.cc/yy/1382736838
 国外高分大片,https://mursor.ottiptv.cc/yy/1382736867
 叛逆者,https://mursor.ottiptv.cc/yy/1382736868
 痞子殿下（普通话）,https://mursor.ottiptv.cc/yy/1382736869
-拳拳到肉 · 搏击燃情,https://mursor.ottiptv.cc/yy/1382736870
+拳拳到肉，搏击燃情,https://mursor.ottiptv.cc/yy/1382736870
 电影百团大战,https://mursor.ottiptv.cc/yy/1382736871
 蛇王 2021 巨兽来袭,https://mursor.ottiptv.cc/yy/1382736872
 精武英雄-李连杰主演经典动作片,https://mursor.ottiptv.cc/yy/1382736873
@@ -2724,7 +2724,7 @@ YY用户,https://mursor.ottiptv.cc/yy/1382745104
 哈利波特全集,https://mursor.ottiptv.cc/yy/1382745105
 儿大不由爹,https://mursor.ottiptv.cc/yy/1382745106
 YY用户,https://mursor.ottiptv.cc/yy/1382745110
-深海巨兽惊现 · 渔民与神秘生物的生存博弈,https://mursor.ottiptv.cc/yy/1382745111
+深海巨兽惊现，渔民与神秘生物的生存博弈,https://mursor.ottiptv.cc/yy/1382745111
 YY用户,https://mursor.ottiptv.cc/yy/1382745113
 YY用户,https://mursor.ottiptv.cc/yy/1382745114
 最美的青春,https://mursor.ottiptv.cc/yy/1382745116
@@ -2732,7 +2732,7 @@ YY用户,https://mursor.ottiptv.cc/yy/1382745117
 欢乐集结号58-70,https://mursor.ottiptv.cc/yy/1382745119
 陈情令,https://mursor.ottiptv.cc/yy/1382745121
 熊出没之探险日记-森林探险记,https://mursor.ottiptv.cc/yy/1382745122
-papi酱主演 · 北漂生活中的爱情与梦想,https://mursor.ottiptv.cc/yy/1382745124
+papi酱主演，北漂生活中的爱情与梦想,https://mursor.ottiptv.cc/yy/1382745124
 我的体育老师,https://mursor.ottiptv.cc/yy/1382745169
 妖神记之黑狱篇,https://mursor.ottiptv.cc/yy/1382745173
 国内动作电影,https://mursor.ottiptv.cc/yy/1382745175

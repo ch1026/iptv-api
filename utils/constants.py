@@ -78,7 +78,7 @@ url_pattern = re.compile(
 
 rt_url_pattern = re.compile(r"^(rtmp|rtsp)://.*$")
 
-demo_txt_pattern = re.compile(r"^(?P<name>[^,，]+)[,，]?(?!#genre#)(?P<value>.+)?$")
+demo_txt_pattern = re.compile(r"^(?P<name>[^,]+)(?:,(?!#genre#)(?P<value>.+))?$")
 
 txt_pattern = re.compile(r"^(?P<name>[^,，]+)[,，](?!#genre#)(?P<value>.+)$")
 
