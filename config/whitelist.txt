@@ -2841,8 +2841,30 @@ YY用户,https://mursor.ottiptv.cc/yy/1382851602
 老片回放武林外传,https://mursor.ottiptv.cc/bilibili/22102223
 武林外传放映中,https://mursor.ottiptv.cc/bilibili/21623527
 铁齿铜牙纪晓岚,https://mursor.ottiptv.cc/bilibili/23333830
-海绵宝宝24H,https://mursor.ottiptv.cc/bilibili/14495324
+童年影视剧,https://mursor.ottiptv.cc/bilibili/15030833
+灵魂摆渡,https://mursor.ottiptv.cc/bilibili/15030833
+观影团古装经典,https://mursor.ottiptv.cc/bilibili/1712965698
+小林子看剧,https://mursor.ottiptv.cc/bilibili/1887758385
+大家一起看剧,https://mursor.ottiptv.cc/bilibili/1867552930
+白看不腻,https://mursor.ottiptv.cc/bilibili/24090914
+弯月湾剧场,https://mursor.ottiptv.cc/bilibili/1962430473
 街坊剧场,https://mursor.ottiptv.cc/bilibili/22832960
+粤语电影鉴赏,https://mursor.ottiptv.cc/bilibili/1916506676
+百日看完豆瓣TOP250,https://mursor.ottiptv.cc/bilibili/1769643614
+陪我一起看,https://mursor.ottiptv.cc/bilibili/1975556358
+知微剧场,https://mursor.ottiptv.cc/bilibili/1791696396
+爱森公寓,https://mursor.ottiptv.cc/bilibili/1769647534
+萌宅屋,https://mursor.ottiptv.cc/bilibili/1769647558
+小宅,https://mursor.ottiptv.cc/bilibili/1764829245
+韩剧女主,https://mursor.ottiptv.cc/bilibili/1790623233
+
+海绵宝宝24H,https://mursor.ottiptv.cc/bilibili/14495324
+24H二次元点播台,https://mursor.ottiptv.cc/bilibili/1724219527
+24h点播播播间,https://mursor.ottiptv.cc/bilibili/1906335245
+高清重制动漫画风,https://mursor.ottiptv.cc/bilibili/32020495
+小猪佩奇西游记,https://mursor.ottiptv.cc/bilibili/23140763
+动漫同人故事会,https://mursor.ottiptv.cc/bilibili/1837271186
+电子榨菜,https://mursor.ottiptv.cc/bilibili/26645210
 
 [KEYWORDS]
 # 以下区域是关键字白名单，某频道获取到的接口地址中含有指定关键字，则该接口会被加入该频道的白名单，多条记录换行输入。
