@@ -2838,6 +2838,11 @@ YY用户,https://mursor.ottiptv.cc/yy/1382851602
 【火凤凰】,https://mursor.ottiptv.cc/yy/1508456184
 
 # bili放映厅
+老片回放武林外传,https://mursor.ottiptv.cc/bilibili/22102223
+武林外传放映中,https://mursor.ottiptv.cc/bilibili/21623527
+铁齿铜牙纪晓岚,https://mursor.ottiptv.cc/bilibili/23333830
+海绵宝宝24H,https://mursor.ottiptv.cc/bilibili/14495324
+街坊剧场,https://mursor.ottiptv.cc/bilibili/22832960
 
 [KEYWORDS]
 # 以下区域是关键字白名单，某频道获取到的接口地址中含有指定关键字，则该接口会被加入该频道的白名单，多条记录换行输入。
